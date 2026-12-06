@@ -37,7 +37,7 @@ Make sure MoanMod works on its own before adding this addon.
 
 ### 3. Install this addon
 
-1. Download the latest zip from the **Releases** page of this repo.
+1. Download the latest zip.
 2. Put `MoanModModuleSounds.dll` in your `Mods` folder, next to `MoanMod.dll`.
 3. Copy the `sounds_...` folders from the zip into `Mods/MoanMod/`.
 
@@ -53,8 +53,9 @@ My Dystopian Robot Girlfriend/
         ├── breath/
         ├── cumming/
         ├── sounds_araara/      <= sounds for the Ara Ara module
-        ├── sounds_catgirl/
-        └── sounds_femcel/
+        ├── sounds_catgirl/     <= sounds for the Catgirl module
+        └── sounds_femcel/      <= sounds for the Femcel module 
+
 ```
 
 Start the game. In the MelonLoader console you should see a line like
