@@ -45,4 +45,4 @@ A module folder can be partial: any empty category uses the default sounds. So `
   can contain only `while/` if that's all you want to change.
 Folders are read once at game start (like MoanMod). Restart the game after adding sounds.
 
-IDK if it works with the fancy kind of modded modules cannot be bothered to test ¯\_(ツ)_/¯ (delete this for the fancy formal GitHub release lol)
+IDK if it works with the fancy kind of modded modules cannot be bothered to test ¯\_(ツ)_/¯ 
